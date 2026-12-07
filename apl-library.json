@@ -1,0 +1,20 @@
+{
+  "name": "girder_client",
+  "package": "girder-client",
+  "version": "1.0.0",
+  "title": "مكتبة girder_client — مكتبة girder_client للغة APL للغة APL",
+  "description": "مكتبة girder_client للغة APL. كلمات عربية للغة APL تلف حزمة girder_client.",
+  "entry": "girder_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "girder-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "girder_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-girder_client"
+}
