@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة girder_client للغة APL
 
 مكتبة girder_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `girder_client`.
